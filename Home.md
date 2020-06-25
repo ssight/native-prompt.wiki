@@ -1,1 +1,1 @@
-Welcome to the native-prompt wiki! If you want to know how to use native-prompt, have a look at the [README](https://github.com/ssight/native-prompt#readme)
+Welcome to the native-prompt wiki! If you want to know how to use native-prompt, have a look at the [README](https://github.com/ssight/native-prompt#usage)
